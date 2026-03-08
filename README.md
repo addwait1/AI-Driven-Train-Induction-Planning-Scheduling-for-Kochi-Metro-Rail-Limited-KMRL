@@ -1,0 +1,2 @@
+# AI-Driven-Train-Induction-Planning-Scheduling-for-Kochi-Metro-Rail-Limited-KMRL
+AI-driven train induction planning for Kochi Metro Rail Limited uses artificial intelligence to optimize train deployment, scheduling, and maintenance. By analyzing passenger demand and real-time data, AI improves train frequency, reduces delays, enhances safety, and ensures efficient metro operations with better passenger service.
